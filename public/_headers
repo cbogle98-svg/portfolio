@@ -16,3 +16,7 @@
 # Digital business card contact file: phones open it as a contact, not a text file.
 /cody.vcf
   Content-Type: text/vcard; charset=utf-8
+
+# Luc de Keratry's digital card (bosqueworks.com/luc) contact file.
+/luc.vcf
+  Content-Type: text/vcard; charset=utf-8
