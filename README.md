@@ -1,6 +1,6 @@
 # Cody Bogle — Portfolio
 
-Personal business front page for Cody Bogle's web design business serving local trades and service businesses in Erath County, TX.
+Personal business front page for Cody Bogle's web design business serving local businesses in Erath County, TX.
 
 Built with **Astro + Tailwind CSS**, deployed to **Cloudflare Pages** with auto-deploy via **GitHub Actions**.
 
