@@ -29,9 +29,9 @@
   },
   "hero": {
     "badge": "For Local Businesses",
-    "headlinePart1": "Websites Built for People Who",
-    "headlineGradient": "Work With Their Hands",
-    "description": "Professional web design for contractors, HVAC techs, welders, builders, plumbers, ranchers, and tradesmen across Erath County. Sites that bring real customers through your door — built by someone who understands how you work.",
+    "headlinePart1": "Websites for the Businesses That",
+    "headlineGradient": "Keep This Town Running",
+    "description": "Professional web design for shops, restaurants, salons, contractors, ranches, and every other local business across Erath County. Sites that bring real customers through your door — built by a neighbor who understands how you work.",
     "primaryCtaText": "Start Your Project",
     "secondaryCtaText": "See My Work",
     "stats": [
@@ -80,8 +80,8 @@
   },
   "portfolio": {
     "eyebrow": "Real Work, Real Range",
-    "headline": "Built for Local Trades",
-    "subhead": "A live client site and a fresh concept exploration — different industries, different design languages, both hand-built. Proof I can design for whatever local trade you bring me.",
+    "headline": "Built for Local Businesses",
+    "subhead": "A live client site and a fresh concept exploration — different industries, different design languages, both hand-built. Proof I can design for whatever kind of business you bring me.",
     "items": [
       {
         "id": "hydrostrike",
@@ -111,7 +111,7 @@
         "url": "/concepts/ranch",
         "displayUrl": "bosqueworks.com/concepts/ranch",
         "location": "Erath County · Texas",
-        "description": "A cinematic, single-page scroll-snap concept for a multi-generation Texas ranch — cow/calf, custom hay, and ag services rolled into one editorial design language. Earthy palette, serif typography, deliberate pacing. The opposite of utility-driven trades sites — proof that the same hand can shift register when the brand calls for it.",
+        "description": "A cinematic, single-page scroll-snap concept for a multi-generation Texas ranch — cow/calf, custom hay, and ag services rolled into one editorial design language. Earthy palette, serif typography, deliberate pacing. The opposite of a utility-driven service site — proof that the same hand can shift register when the brand calls for it.",
         "features": [
           "Cinematic single-page scroll-snap layout (5 panels)",
           "Editorial serif typography (Playfair Display + Source Serif)",
@@ -128,14 +128,14 @@
   "about": {
     "eyebrow": "About Me",
     "headline": "Your Neighbor, Not a Faceless Agency",
-    "intro": "I build websites for local trades and service businesses across Erath County. Air Force veteran, Texas-raised, with a background in tech and project management — which means I don't just make things look good. I make sure the whole process is smooth, on time, and on budget.",
+    "intro": "I build websites for local businesses across Erath County. Air Force veteran, Texas-raised, with a background in tech and project management — which means I don't just make things look good. I make sure the whole process is smooth, on time, and on budget.",
     "body1": "When you work with me, you're working directly with the person building your site. No account managers, no outsourced developers overseas, no runaround. I'm right here in Erath County.",
-    "body2": "I understand what local trades need because I live here and I've worked with my hands too. Whether you're a contractor, an HVAC tech, a welder, a builder, or a service company — I know your customers and I know how to reach them online.",
+    "body2": "I understand what local businesses need because I live here and I shop, eat, and get my truck fixed here too. Whether you run a boutique, a restaurant, a salon, a shop, or a contracting crew — I know your customers and I know how to reach them online.",
     "credentials": [
       "Air Force Veteran",
       "Texas Raised",
       "Full-Stack Developer",
-      "Built for Local Trades"
+      "Built for Local Businesses"
     ]
   },
   "pricing": {
@@ -312,7 +312,7 @@
       },
       {
         "q": "What's the monthly retainer?",
-        "a": "Every project includes a $50/month retainer that covers hosting, security updates, uptime monitoring, content changes (new photos, updated hours, added services — just text me), and a monthly traffic report so you can see what your site is doing. It's less than one service call for most trades, and it means you never have to think about your website — that's my job."
+        "a": "Every project includes a $50/month retainer that covers hosting, security updates, uptime monitoring, content changes (new photos, updated hours, added services — just text me), and a monthly traffic report so you can see what your site is doing. It's one flat $50 a month, and it means you never have to think about your website — that's my job."
       },
       {
         "q": "Can I cancel the retainer?",

@@ -8,7 +8,7 @@ Three font systems, each scoped intentionally — do NOT unify.
 
 | Surface | Heading font | Body font | Reason |
 |---|---|---|---|
-| Portfolio (bosqueworks.com) | Inter | Arial | Editorial weight on heading conveys craft; Arial body keeps the trades-friendly read. |
+| Portfolio (bosqueworks.com) | Inter | Arial | Editorial weight on heading conveys craft; Arial body keeps a plain, friendly read. |
 | Demo sites (demos.bosqueworks.com) | Per-client (Google Fonts via `client.brand.fontHeading`) | Per-client (Google Fonts via `client.brand.fontBody`) | Each prospect's demo is brand-personalized — distinct fonts are a feature, not a bug. |
 | Marketing print (brochure, business card, decision sheet) | Arial | Arial | Print legibility + no font-embed dependency for distributed PDFs. |
 
@@ -20,7 +20,7 @@ Two taglines, each scoped intentionally.
 
 | Tagline | Where used | Role |
 |---|---|---|
-| "Websites for Local Businesses" | Portfolio site (Hero badge), digital card (/card), brochure header, decision sheet | **Primary** — short enough for a card. The hero headline and about copy still name the trades ICP. Use this everywhere unless there's a specific reason to swap. (Shortened 2026-10-25 from "Websites for Local Trades & Service Businesses".) |
+| "Websites for Local Businesses" | Portfolio site (Hero badge), digital card (/card), brochure header, decision sheet | **Primary** — short enough for a card. Since Dec 2026 the hero and about copy speak to any local business too, not just the trades. Use this everywhere unless there's a specific reason to swap. (Shortened 2026-10-25 from "Websites for Local Trades & Service Businesses".) |
 | "Your real business. Built into a real website." | Business card back only | **Punchy variant** — for spaces where the descriptive tagline is too long. Card-back is small format; the punchy line earns the space. |
 
 Don't dual-use them on the same surface. Pick the one that fits the format.
