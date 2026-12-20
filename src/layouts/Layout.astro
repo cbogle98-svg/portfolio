@@ -9,17 +9,23 @@ interface Props {
   ogImage?: string;
   /** Schema.org type override — defaults to no per-page schema; the Layout always emits ProfessionalService for the site. */
   schemaType?: 'WebPage' | 'Article' | 'AboutPage' | 'ContactPage';
+  /** Keep the page out of search results (and out of the sitemap via astro.config.mjs). */
+  noindex?: boolean;
 }
 
-const { title, description, ogImage, schemaType } = Astro.props;
+const { title, description, ogImage, schemaType, noindex } = Astro.props;
 
 const SITE_URL = 'https://bosqueworks.com';
-const pageTitle = title ?? `${config.owner.name} — ${config.owner.title} — ${config.owner.location}`;
-const pageDesc = description ?? `${config.owner.tagline}. Based in ${config.owner.location}, serving ${config.owner.serviceArea}.`;
+const pageTitle = title ?? `Web Design in ${config.owner.location} | ${config.owner.businessName}`;
+const pageDesc = description ?? `Work directly with ${config.owner.name} at ${config.owner.businessName} in ${config.owner.location}. Small business websites start at $200 plus $50/month, and most sites launch in 2 to 4 weeks.`;
 
-// Canonical URL — strip trailing slash to keep consistent (Astro emits /foo/ by default but we canonical to /foo)
-const pathname = Astro.url.pathname.replace(/\/$/, '') || '/';
-const canonicalUrl = `${SITE_URL}${pathname === '/' ? '/' : pathname}`;
+// The business entity is the same on every page, so its description must not change with the page.
+const businessDesc = `${config.owner.tagline}. Based in ${config.owner.location}, serving ${config.owner.serviceArea}.`;
+
+// Canonical URL — Cloudflare Pages serves /foo/ and 308-redirects /foo to it, so canonicals
+// must keep the trailing slash or they point at a redirect.
+const pathname = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const canonicalUrl = `${SITE_URL}${pathname}`;
 
 const ogImageUrl = ogImage ?? `${SITE_URL}/brand/logo-horizontal-light.svg`;
 
@@ -31,7 +37,7 @@ const professionalServiceSchema = {
   '@id': `${SITE_URL}/#business`,
   name: config.owner.businessName,
   alternateName: config.owner.businessLegalName,
-  description: pageDesc,
+  description: businessDesc,
   url: SITE_URL,
   telephone: config.owner.phone,
   email: config.owner.email,
@@ -98,6 +104,7 @@ const webPageSchema = schemaType
     <title>{pageTitle}</title>
     <meta name="description" content={pageDesc} />
     <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex" />}
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />

@@ -30,7 +30,7 @@
   "hero": {
     "badge": "For Local Businesses",
     "headlinePart1": "Websites for the Businesses That",
-    "headlineGradient": "Keep This Town Running",
+    "headlineGradient": "Keep Stephenville Running",
     "description": "Professional web design for shops, restaurants, salons, contractors, ranches, and every other local business across Erath County. Sites that bring real customers through your door — built by a neighbor who understands how you work.",
     "primaryCtaText": "Start Your Project",
     "secondaryCtaText": "See My Work",
@@ -98,7 +98,7 @@
           "Click-to-call CTA on every screen",
           "Custom domain with managed hosting and SSL"
         ],
-        "screenshot": "/portfolio/hydrostrike-mobile.png",
+        "screenshot": "/portfolio/hydrostrike-mobile.webp",
         "screenshotType": "mobile",
         "ctaText": "Visit Live Site",
         "badge": { "text": "Live", "color": "#10B981", "pulse": true }
@@ -108,7 +108,7 @@
         "name": "A Cow/Calf & Hay Operation",
         "tag": "Concept · Ranch & Ag",
         "tagColor": "#C9A961",
-        "url": "/concepts/ranch",
+        "url": "/concepts/ranch/",
         "displayUrl": "bosqueworks.com/concepts/ranch",
         "location": "Erath County · Texas",
         "description": "A cinematic, single-page scroll-snap concept for a multi-generation Texas ranch — cow/calf, custom hay, and ag services rolled into one editorial design language. Earthy palette, serif typography, deliberate pacing. The opposite of a utility-driven service site — proof that the same hand can shift register when the brand calls for it.",
@@ -118,7 +118,7 @@
           "Earth-tone palette tailored to land and heritage brands",
           "Built standalone — no shared chrome with the marketing site"
         ],
-        "screenshot": "/portfolio/ranch-concept.png",
+        "screenshot": "/portfolio/ranch-concept.webp",
         "screenshotType": "desktop",
         "ctaText": "View Concept",
         "badge": { "text": "Concept", "color": "#C9A961", "pulse": false }
@@ -284,11 +284,11 @@
       },
       {
         "q": "Do I own my website when it's finished?",
-        "a": "Yes, 100%. Your website, your domain, your content — it all belongs to you. Most of my clients let me host their site (it's the easy path), but if you ever want to take it somewhere else, you can. I'll hand over the files, transfer the domain to your name, and walk you through getting it set up wherever you want. No lock-in, no hostage situations — that's not how I do business."
+        "a": "Yes, 100%. Your website, your domain, your content — it all belongs to you. I host every site I build as part of the monthly retainer, but if you ever want to take it somewhere else, you can. I'll hand over the files, transfer the domain to your name, and walk you through getting it set up wherever you want. No lock-in, no hostage situations — that's not how I do business."
       },
       {
         "q": "Do I have to use you for hosting?",
-        "a": "Nope. I offer hosting because most local business owners don't want to deal with servers, SSL certificates, and downtime alerts — and frankly, it's just easier for everyone if I handle it. But if you have a tech-savvy nephew, an existing host you like, or just want to do it yourself, I'll build the site, hand you the files, and help you get it live somewhere else."
+        "a": "Yes. Hosting is part of every build, and it's what the $50/month retainer covers: I keep your site fast, secure, and up to date so you never have to think about servers or SSL certificates. You're never locked in, though. Cancel with 30 days notice and I'll hand over your files and domain and help you move wherever you want."
       },
       {
         "q": "What if I already have a website but it's outdated?",
