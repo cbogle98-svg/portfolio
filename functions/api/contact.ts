@@ -11,13 +11,16 @@ interface Env {
   TURNSTILE_SECRET_KEY: string;
 }
 
+// Set here, never read from the request: otherwise anyone who solves the captcha
+// can send email from our domain to any address.
+const RECIPIENT = "cody@bosqueworks.com";
+
 interface ContactPayload {
   name?: string;
   email?: string;
   phone?: string;
   message?: string;
   service_interest?: string;
-  recipient_email?: string;
   subject_prefix?: string;
   business_name?: string;
   website?: string;
@@ -81,16 +84,11 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const message = (data.message || "").trim();
   const phone = (data.phone || "").trim();
   const service = (data.service_interest || "").trim();
-  const recipient = (data.recipient_email || "").trim();
   const subjectPrefix = (data.subject_prefix || "New portfolio inquiry").trim();
   const businessName = (data.business_name || "").trim();
 
   if (!name || !email || !message) {
     return json(400, { ok: false, error: "Name, email, and message are required." });
-  }
-
-  if (!recipient) {
-    return json(500, { ok: false, error: "Configuration error. Contact the site owner." });
   }
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -183,7 +181,7 @@ ${message}
     },
     body: JSON.stringify({
       from: "Bosque Works Forms <forms@mail.bosqueworks.com>",
-      to: [recipient],
+      to: [RECIPIENT],
       reply_to: email,
       subject: subjectLine,
       html: htmlBody,

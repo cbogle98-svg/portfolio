@@ -16,7 +16,6 @@ const hasEmail = client.business.email && !client.business.email.startsWith('REP
 const isFull = variant === 'full';
 
 // Routes through the portfolio's existing /api/contact (Resend + Turnstile).
-const recipientEmail = client.contact?.recipientEmail ?? config.contact.recipientEmail;
 const subjectPrefix = client.contact?.subjectPrefix ?? 'Lost Draw (concept) hunt inquiry';
 const turnstileSiteKey = config.contact.turnstileSiteKey ?? '';
 const turnstileEnabled = turnstileSiteKey && turnstileSiteKey !== 'REPLACE_WITH_TURNSTILE_SITE_KEY';
@@ -43,7 +42,6 @@ const bosqueWorksPhoneDisplay = '(256) 868-0255';
         )}
 
         <form data-outfitter-booking action="/api/contact" method="POST" class="space-y-4">
-          <input type="hidden" name="recipient_email" value={recipientEmail} />
           <input type="hidden" name="subject_prefix" value={subjectPrefix} />
           <input type="hidden" name="business_name" value={client.business.name} />
           <!-- Honeypot: real users never see or fill this -->
@@ -219,7 +217,7 @@ const bosqueWorksPhoneDisplay = '(256) 868-0255';
         }
 
         // Build the payload the portfolio /api/contact endpoint expects.
-        // It reads name/email/phone/service_interest/message (+ recipient_email,
+        // It reads name/email/phone/service_interest/message (+
         // subject_prefix, business_name, website honeypot, cf-turnstile-response).
         // Fold the outfitter-specific dates/party fields into the message.
         const fd = new FormData(form);

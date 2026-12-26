@@ -172,7 +172,6 @@ export const lostDraw = {
   // Booking form routes through the portfolio's existing /api/contact
   // (Resend + Turnstile). Inquiries land with Cody for the demo.
   contact: {
-    recipientEmail: 'cody@bosqueworks.com',
     subjectPrefix: 'Lost Draw (concept) hunt inquiry',
     successMessage: 'Inquiry sent — check your inbox.',
     errorMessage: 'Sorry, something went wrong. Please try again.',

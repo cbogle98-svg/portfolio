@@ -5,7 +5,7 @@ import config from '../data/config.json';
 interface Props {
   title?: string;
   description?: string;
-  /** Override OG image — defaults to the site logo. Should be an absolute URL. */
+  /** Override OG image — defaults to the site-wide share image. Should be an absolute URL. */
   ogImage?: string;
   /** Schema.org type override — defaults to no per-page schema; the Layout always emits ProfessionalService for the site. */
   schemaType?: 'WebPage' | 'Article' | 'AboutPage' | 'ContactPage';
@@ -27,7 +27,8 @@ const businessDesc = `${config.owner.tagline}. Based in ${config.owner.location}
 const pathname = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 const canonicalUrl = `${SITE_URL}${pathname}`;
 
-const ogImageUrl = ogImage ?? `${SITE_URL}/brand/logo-horizontal-light.svg`;
+// Must be a PNG or JPG: Facebook, iMessage and most link previews don't render SVG.
+const ogImageUrl = ogImage ?? `${SITE_URL}/brand/og.png`;
 
 // Schema.org: site-wide ProfessionalService block. Search engines build a knowledge graph
 // from this — especially valuable for local services (rich snippets, GBP linkage, etc.).
