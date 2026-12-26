@@ -11,7 +11,6 @@ const turnstileSiteKey = config.contact.turnstileSiteKey ?? '';
   method="POST"
   class="flex flex-col gap-3"
 >
-  <input type="hidden" name="recipient_email" value={config.contact.recipientEmail} />
   <input type="hidden" name="subject_prefix" value={config.contact.subjectPrefix} />
   <input type="hidden" name="business_name" value={config.owner.businessName} />
 
